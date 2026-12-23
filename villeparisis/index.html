@@ -34,14 +34,45 @@ a.l:focus-visible{outline-color:var(--rouge);outline-offset:-3px}
 small,.vide{color:var(--doux);font-size:.88rem}
 time{flex:none;width:92px;font-weight:700;color:var(--rouge)}
 footer{border-top:1px solid var(--trait);padding:18px 0 32px}
+.tete{display:flex;align-items:center;justify-content:space-between;gap:28px}
+.tete>div{flex:1;min-width:0}
+.ecu{flex:none;width:clamp(120px,32vw,250px)}
+#rubriques{display:block}
+#rubriques ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px;background:none;border:0;border-radius:0;overflow:visible}
+#rubriques li{border:0}
+#rubriques .l{height:100%;min-height:176px;flex-direction:column;align-items:flex-start;gap:12px;padding:16px;border-radius:14px;background:var(--t);color:var(--e)}
+#rubriques .l svg{width:60px;height:60px;stroke:var(--e);stroke-width:1.5}
+#rubriques .l small{color:inherit}
+#rubriques .l b{line-height:1.25}
+#rubriques a.l:hover{filter:brightness(1.08)}
+#rubriques section:nth-child(1){--t:#d9ee2b;--e:#14231f}
+#rubriques section:nth-child(2){--t:#b3241a;--e:#fff}
+#rubriques section:nth-child(3){--t:#1c5c52;--e:#fff}
+#rubriques section:nth-child(4){--t:#f3c9a5;--e:#3a1d10}
+#rubriques li[hidden]{display:none}
 </style>
 </head>
 <body>
 <div id="annonce" hidden><div class="cadre"></div></div>
-<header><div class="cadre">
+<header><div class="cadre tete"><div>
   <h1>La Remise</h1>
   <p>Les outils du centre de Villeparisis, au même endroit.</p>
   <input id="q" type="search" placeholder="Chercher un outil" aria-label="Chercher un outil">
+  </div>
+  <svg class="ecu" viewBox="0 0 240 270" role="img" aria-label="Écusson : un fourgon sort de la remise">
+    <path d="M12 12h216v138c0 56-46 88-108 112C58 238 12 206 12 150z" fill="#d9ee2b"/>
+    <path d="M24 24h192v126c0 48-40 76-96 98-56-22-96-50-96-98z" fill="#0b2521"/>
+    <path d="M44 62l76-28 76 28v14H44z" fill="#f3c9a5"/>
+    <path d="M54 84h132M54 94h132" stroke="#52756d" stroke-width="5"/>
+    <path d="M88 104h22v9H88zM130 104h22v9h-22z" fill="#59b7ff"/>
+    <rect x="66" y="112" width="108" height="86" rx="10" fill="#c92e22"/>
+    <path d="M78 122h84v32H78z" fill="#cfe9f2"/><path d="M120 122v32" stroke="#c92e22" stroke-width="5"/>
+    <path d="M66 162h108v10H66z" fill="#d9ee2b"/>
+    <circle cx="82" cy="184" r="7" fill="#fff"/><circle cx="158" cy="184" r="7" fill="#fff"/>
+    <path d="M98 180h44M98 188h44" stroke="#0b2521" stroke-width="4"/>
+    <path d="M72 198h22v13H72zM146 198h22v13h-22z" fill="#52756d"/>
+    <text x="120" y="230" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-weight="800" font-size="17">77</text>
+  </svg>
 </div></header>
 <div class="bande"></div>
 <main class="cadre">
